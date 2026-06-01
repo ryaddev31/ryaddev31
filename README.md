@@ -2,7 +2,7 @@
 
 CS Student · Front-end Developer
 
-Landing pages · Static shop pages · Showcase websites · Average calculators · Mini JS games
+I build landing pages, static shop pages, showcase websites and mini JS games. I also develop grade average calculators used by real students across multiple university levels.
 
 ---
 
@@ -14,9 +14,9 @@ Landing pages · Static shop pages · Showcase websites · Average calculators �
 
 ### 🚀 Projects
 
-- [Average Calculator — Ing](https://ing-nieure-1-informatique.vercel.app/)
-- [Average Calculator — L2](https://l2-average-calculator.vercel.app/)
 - [Average Calculator — L1](https://l1averagecalculator.vercel.app/)
+- [Average Calculator — L2](https://l2-average-calculator.vercel.app/)
+- [Average Calculator — 1ère Année Ingénieur](https://ing-nieure-1-informatique.vercel.app/)
 
 ---
 
