@@ -16,4 +16,6 @@ CS Student · Front-end Developer
 
 ---
 
-📬 ryaddevinfo@gmail.com
+### 📬 Contact
+
+[![Gmail](https://img.shields.io/badge/Gmail-ryaddevinfo@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ryaddevinfo@gmail.com)
