@@ -14,9 +14,9 @@ I build landing pages, static shop pages, showcase websites and mini JS games. I
 
 ### 🚀 Projects
 
-- [Average Calculator — L1](https://l1averagecalculator.vercel.app/)
-- [Average Calculator — L2](https://l2-average-calculator.vercel.app/)
-- [Average Calculator — 1ère Année Ingénieur](https://ing-nieure-1-informatique.vercel.app/)
+- [Average Calculator L1](https://l1averagecalculator.vercel.app/)
+- [Average Calculator L2](https://l2-average-calculator.vercel.app/)
+- [Average Calculator 1ère Année Ingénieur](https://ing-nieure-1-informatique.vercel.app/)
 
 ---
 
